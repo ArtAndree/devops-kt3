@@ -6,7 +6,7 @@ describe('KT3 HTTP routes', () => {
     const response = await request(app).get('/');
     expect(response.status).toBe(200);
     expect(response.headers['content-type']).toMatch(/text\/plain/);
-    expect(response.text).toBe('KT3 App');
+    expect(response.text).toBe('BROKEN EXPECTATION');
   });
 
   test('GET /health returns healthy JSON', async () => {
