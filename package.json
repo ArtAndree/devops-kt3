@@ -1,0 +1,24 @@
+{
+  "name": "devops-kt3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KT3 Node.js CI/CD assignment",
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "lint": "eslint .",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "express": "4.22.3"
+  },
+  "devDependencies": {
+    "eslint": "9.39.5",
+    "globals": "16.5.0",
+    "jest": "30.5.2",
+    "pg": "8.23.1",
+    "supertest": "7.3.2"
+  }
+}
